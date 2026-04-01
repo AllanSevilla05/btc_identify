@@ -1,0 +1,23 @@
+[project]
+name = "btc"
+version = "2.0.0"
+description = "Bitcoin Fraud Detection via Multi-Party Federated Prediction Fusion"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "aiohttp>=3.13.3",
+    "asyncio>=4.0.0",
+    "beautifulsoup4>=4.12",
+    "jupyter>=1.1.1",
+    "lxml>=5.0",
+    "matplotlib>=3.8",
+    "networkx>=3.2",
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "requests>=2.31",
+    "scikit-learn>=1.4",
+    "xgboost>=2.0",
+    "lightgbm>=4.0",
+]
+
+

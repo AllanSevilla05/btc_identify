@@ -1,0 +1,25 @@
+method,threshold,detected,total,recall
+Bank A (Transactional),0.3,503,600,0.8383333333333334
+Bank A (Transactional),0.5,431,600,0.7183333333333334
+Bank A (Transactional),0.7,338,600,0.5633333333333334
+Bank B (Address),0.3,525,600,0.875
+Bank B (Address),0.5,434,600,0.7233333333333334
+Bank B (Address),0.7,326,600,0.5433333333333333
+Bank C (Community-70%),0.3,0,600,0.0
+Bank C (Community-70%),0.5,0,600,0.0
+Bank C (Community-70%),0.7,0,600,0.0
+A+B (No Community Intel),0.3,530,600,0.8833333333333333
+A+B (No Community Intel),0.5,457,600,0.7616666666666667
+A+B (No Community Intel),0.7,345,600,0.575
+Oracle (All Pooled),0.3,407,600,0.6783333333333333
+Oracle (All Pooled),0.5,313,600,0.5216666666666666
+Oracle (All Pooled),0.7,246,600,0.41
+Fusion (Equal),0.3,521,600,0.8683333333333333
+Fusion (Equal),0.5,335,600,0.5583333333333333
+Fusion (Equal),0.7,221,600,0.36833333333333335
+Fusion (Community-heavy),0.3,510,600,0.85
+Fusion (Community-heavy),0.5,252,600,0.42
+Fusion (Community-heavy),0.7,0,600,0.0
+Fusion (Transactional-heavy),0.3,523,600,0.8716666666666667
+Fusion (Transactional-heavy),0.5,351,600,0.585
+Fusion (Transactional-heavy),0.7,222,600,0.37
